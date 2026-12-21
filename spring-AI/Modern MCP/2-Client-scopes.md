@@ -3,6 +3,7 @@
 ## **1. What are Client Scopes?**
 
 Client Scopes define the lifecycle and reuse strategy of MCP client instances in Spring AI's Modern MCP architecture.
+A client scope defines which MCP resources and capabilities are available to a particular client or group of clients, rather than exposing everything to every client.
 
 In simple terms, they determine:
 
